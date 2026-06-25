@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "hanzi": "爱好",
+    "pinyin": "ài hào",
+    "english": "hobby; interest",
+    "exampleChinese": "我的爱好是读书和旅行。",
+    "examplePinyin": "Wǒ de ài hào shì dú shū hé lǚ xíng.",
+    "exampleEnglish": "My hobbies are reading and traveling."
+  },
+  {
+    "id": 2,
+    "hanzi": "安排",
+    "pinyin": "ān pái",
+    "english": "to arrange; to plan",
+    "exampleChinese": "请帮我安排一下会议时间。",
+    "examplePinyin": "Qǐng bāng wǒ ān pái yí xià huì yì shí jiān.",
+    "exampleEnglish": "Please help me arrange the meeting time."
+  },
+  {
+    "id": 3,
+    "hanzi": "安全",
+    "pinyin": "ān quán",
+    "english": "safe; safety",
+    "exampleChinese": "安全第一，预防为主。",
+    "examplePinyin": "Ān quán dì yī, yù fáng wéi zhǔ.",
+    "exampleEnglish": "Safety first, prevention foremost."
+  },
+  {
+    "id": 4,
+    "hanzi": "安装",
+    "pinyin": "ān zhuāng",
+    "english": "to install; to set up",
+    "exampleChinese": "我需要安装一个新的软件。",
+    "examplePinyin": "Wǒ xū yào ān zhuāng yí gè xīn de ruǎn jiàn.",
+    "exampleEnglish": "I need to install a new software."
+  },
+  {
+    "id": 5,
+    "hanzi": "按照",
+    "pinyin": "àn zhào",
+    "english": "according to; in accordance with",
+    "exampleChinese": "请按照说明书操作。",
+    "examplePinyin": "Qǐng àn zhào shuō míng shū cāo zuò.",
+    "exampleEnglish": "Please operate according to the instructions."
+  },
+  {
+    "id": 6,
+    "hanzi": "把握",
+    "pinyin": "bǎ wò",
+    "english": "to grasp; to hold; certainty",
+    "exampleChinese": "我对这次考试很有把握。",
+    "examplePinyin": "Wǒ duì zhè cì kǎo shì hěn yǒu bǎ wò.",
+    "exampleEnglish": "I am very confident about this exam."
+  },
+  {
+    "id": 7,
+    "hanzi": "办理",
+    "pinyin": "bàn lǐ",
+    "english": "to handle; to conduct",
+    "exampleChinese": "我要去银行办理业务。",
+    "examplePinyin": "Wǒ yào qù yín háng bàn lǐ yè wù.",
+    "exampleEnglish": "I'm going to the bank to conduct business."
+  },
+  {
+    "id": 8,
+    "hanzi": "包括",
+    "pinyin": "bāo kuò",
+    "english": "to include; including",
+    "exampleChinese": "价格包括早餐和服务费。",
+    "examplePinyin": "Jià gé bāo kuò zǎo cān hé fú wù fèi.",
+    "exampleEnglish": "The price includes breakfast and service charge."
+  },
+  {
+    "id": 9,
+    "hanzi": "保持",
+    "pinyin": "bǎo chí",
+    "english": "to keep; to maintain",
+    "exampleChinese": "请保持教室清洁。",
+    "examplePinyin": "Qǐng bǎo chí jiào shì qīng jié.",
+    "exampleEnglish": "Please keep the classroom clean."
+  },
+  {
+    "id": 10,
+    "hanzi": "保护",
+    "pinyin": "bǎo hù",
+    "english": "to protect; protection",
+    "exampleChinese": "我们要保护环境。",
+    "examplePinyin": "Wǒ men yào bǎo hù huán jìng.",
+    "exampleEnglish": "We must protect the environment."
+  },
+  {
+    "id": 11,
+    "hanzi": "保证",
+    "pinyin": "bǎo zhèng",
+    "english": "to guarantee; to ensure",
+    "exampleChinese": "我保证按时完成工作。",
+    "examplePinyin": "Wǒ bǎo zhèng àn shí wán chéng gōng zuò.",
+    "exampleEnglish": "I guarantee to complete the work on time."
+  },
+  {
+    "id": 12,
+    "hanzi": "报告",
+    "pinyin": "bào gào",
+    "english": "report; to report",
+    "exampleChinese": "他正在写一份工作报告。",
+    "examplePinyin": "Tā zhèng zài xiě yí fèn gōng zuò bào gào.",
+    "exampleEnglish": "He is writing a work report."
+  },
+  {
+    "id": 13,
+    "hanzi": "暴露",
+    "pinyin": "bào lù",
+    "english": "to expose; to reveal",
+    "exampleChinese": "问题已经暴露出来了。",
+    "examplePinyin": "Wèn tí yǐ jīng bào lù chū lái le.",
+    "exampleEnglish": "The problem has been exposed."
+  },
+  {
+    "id": 14,
+    "hanzi": "爆炸",
+    "pinyin": "bào zhà",
+    "english": "explosion; to explode",
+    "exampleChinese": "工厂发生了爆炸事故。",
+    "examplePinyin": "Gōng chǎng fā shēng le bào zhà shì gù.",
+    "exampleEnglish": "An explosion accident occurred at the factory."
+  },
+  {
+    "id": 15,
+    "hanzi": "背景",
+    "pinyin": "bèi jǐng",
+    "english": "background; context",
+    "exampleChinese": "这本书的背景是二战时期。",
+    "examplePinyin": "Zhè běn shū de bèi jǐng shì èr zhàn shí qī.",
+    "exampleEnglish": "The background of this book is the WWII period."
+  },
+  {
+    "id": 16,
+    "hanzi": "被动",
+    "pinyin": "bèi dòng",
+    "english": "passive; negative",
+    "exampleChinese": "不要总是处于被动状态。",
+    "examplePinyin": "Bú yào zǒng shì chǔ yú bèi dòng zhuàng tài.",
+    "exampleEnglish": "Don't always be in a passive state."
+  },
+  {
+    "id": 17,
+    "hanzi": "本来",
+    "pinyin": "běn lái",
+    "english": "original; originally",
+    "exampleChinese": "我本来打算今天去的。",
+    "examplePinyin": "Wǒ běn lái dǎ suàn jīn tiān qù de.",
+    "exampleEnglish": "I originally planned to go today."
+  },
+  {
+    "id": 18,
+    "hanzi": "本质",
+    "pinyin": "běn zhì",
+    "english": "essence; nature",
+    "exampleChinese": "这是问题的本质所在。",
+    "examplePinyin": "Zhè shì wèn tí de běn zhì suǒ zài.",
+    "exampleEnglish": "This is the essence of the problem."
+  },
+  {
+    "id": 19,
+    "hanzi": "比较",
+    "pinyin": "bǐ jiào",
+    "english": "to compare; comparison",
+    "exampleChinese": "比较这两个方案，哪个更好？",
+    "examplePinyin": "Bǐ jiào zhè liǎng gè fāng àn, nǎ gè gèng hǎo?",
+    "exampleEnglish": "Comparing these two plans, which is better?"
+  },
+  {
+    "id": 20,
+    "hanzi": "比例",
+    "pinyin": "bǐ lì",
+    "english": "proportion; ratio",
+    "exampleChinese": "男女比例是三比二。",
+    "examplePinyin": "Nán nǚ bǐ lì shì sān bǐ èr.",
+    "exampleEnglish": "The male to female ratio is three to two."
+  },
+  {
+    "id": 21,
+    "hanzi": "必然",
+    "pinyin": "bì rán",
+    "english": "inevitable; certainly",
+    "exampleChinese": "努力必然会有回报。",
+    "examplePinyin": "Nǔ lì bì rán huì yǒu huí bào.",
+    "exampleEnglish": "Hard work will inevitably be rewarded."
+  },
+  {
+    "id": 22,
+    "hanzi": "编辑",
+    "pinyin": "biān jí",
+    "english": "to edit; editor",
+    "exampleChinese": "她是这家出版社的编辑。",
+    "examplePinyin": "Tā shì zhè jiā chū bǎn shè de biān jí.",
+    "exampleEnglish": "She is an editor at this publishing house."
+  },
+  {
+    "id": 23,
+    "hanzi": "变革",
+    "pinyin": "biàn gé",
+    "english": "transform; change",
+    "exampleChinese": "科技带来了社会的巨大变革。",
+    "examplePinyin": "Kē jì dài lái le shè huì de jù dà biàn gé.",
+    "exampleEnglish": "Technology has brought great changes to society."
+  },
+  {
+    "id": 24,
+    "hanzi": "便利",
+    "pinyin": "biàn lì",
+    "english": "convenient; convenience",
+    "exampleChinese": "这里交通很便利。",
+    "examplePinyin": "Zhè lǐ jiāo tōng hěn biàn lì.",
+    "exampleEnglish": "Transportation here is very convenient."
+  },
+  {
+    "id": 25,
+    "hanzi": "便条",
+    "pinyin": "biàn tiáo",
+    "english": "note; message",
+    "exampleChinese": "我给你留了一张便条。",
+    "examplePinyin": "Wǒ gěi nǐ liú le yì zhāng biàn tiáo.",
+    "exampleEnglish": "I left you a note."
+  },
+  {
+    "id": 26,
+    "hanzi": "标准",
+    "pinyin": "biāo zhǔn",
+    "english": "standard; criterion",
+    "exampleChinese": "这是行业标准。",
+    "examplePinyin": "Zhè shì háng yè biāo zhǔn.",
+    "exampleEnglish": "This is the industry standard."
+  },
+  {
+    "id": 27,
+    "hanzi": "表达",
+    "pinyin": "biǎo dá",
+    "english": "to express; expression",
+    "exampleChinese": "他用诗歌表达感情。",
+    "examplePinyin": "Tā yòng shī gē biǎo dá gǎn qíng.",
+    "exampleEnglish": "He uses poetry to express emotions."
+  },
+  {
+    "id": 28,
+    "hanzi": "表明",
+    "pinyin": "biǎo míng",
+    "english": "to show; to make clear",
+    "exampleChinese": "数据表明经济在增长。",
+    "examplePinyin": "Shù jù biǎo míng jīng jì zài zēng zhǎng.",
+    "exampleEnglish": "The data shows that the economy is growing."
+  },
+  {
+    "id": 29,
+    "hanzi": "表情",
+    "pinyin": "biǎo qíng",
+    "english": "expression; look",
+    "exampleChinese": "她的表情很严肃。",
+    "examplePinyin": "Tā de biǎo qíng hěn yán sù.",
+    "exampleEnglish": "Her expression is very serious."
+  },
+  {
+    "id": 30,
+    "hanzi": "表扬",
+    "pinyin": "biǎo yáng",
+    "english": "to praise; commend",
+    "exampleChinese": "老师表扬了他的进步。",
+    "examplePinyin": "Lǎo shī biǎo yáng le tā de jìn bù.",
+    "exampleEnglish": "The teacher praised his progress."
+  }
+]
